@@ -1,0 +1,1 @@
+- Added the `bulbul:v4-flash` model to `SarvamTTSService` and `SarvamHttpTTSService`, with its persona voices in `SARVAM_TTS_SPEAKERS_V4_FLASH` (default `shubh_enhi_ads`).
